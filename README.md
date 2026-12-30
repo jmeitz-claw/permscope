@@ -30,7 +30,9 @@ permscope policy trace.jsonl -o policy.json --exclude ".pytest_cache/*" --strict
 
 ## PermScope Pro ($19)
 
-[Get PermScope Pro from the MeitzCraft store](https://meitzcraft7.gumroad.com).
+[Get PermScope Pro from the MeitzCraft store](https://meitzcraft7.gumroad.com/l/jvgnud).
+
+Also available in the **[Agent Safety Bundle](https://meitzcraft7.gumroad.com/l/cqzwpx)**: ContextShield, ToolGate, MCPLock, and PermScope together for $39, compared with $56 separately.
 
 Need multi-run stability analysis, CI drift gates, or recorder blind-spot auditing? **PermScope Pro** ($19 one-time on Gumroad) adds:
 
