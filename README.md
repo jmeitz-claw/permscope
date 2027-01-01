@@ -15,6 +15,8 @@ PermScope Lite records what your Python AI agent, MCP server, or CLI tool *actua
 
 ## Install
 
+PermScope Lite is available on [PyPI](https://pypi.org/project/permscope-cli/).
+
 ```bash
 pip install permscope-cli
 ```
